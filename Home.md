@@ -1,4 +1,4 @@
-**Captain's log, stardate 41153.7.**
+**Captain's log, stardate 41153.7.*
 This website is gonna be finished eventually
 
 **Captain's log, stardate 41155.9.**

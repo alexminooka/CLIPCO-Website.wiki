@@ -6,7 +6,7 @@ Developers are dropping by the second I don't know if we can keep this up
 
 Captain's log, stardate 41158.2.
 The front page is posing a serious threat to the last of the survivors
-Captain's log, stardate 41153.7.
+
 Captain's log, stardate 41160.0.
 Website running and is mostly finished, just needs the final touches
 

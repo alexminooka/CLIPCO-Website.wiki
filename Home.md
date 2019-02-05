@@ -28,7 +28,7 @@ It's been decades since the last update hackers have broken in, the security sys
 **Captain's log, stardate 41192.8.**
 Millions of gigabytes of personal data have been taken. There's currently an ongoing investigation inspecting this website and its crew. I fear lawsuits. 
 
-Captain's log, stardate 41200.7.
+**Captain's log, stardate 41200.7.**
 The amount of damage done amounts to over 5 billion dollars, there's no way of paying it off.
 
 **Captain's log, stardate 41200.9.**

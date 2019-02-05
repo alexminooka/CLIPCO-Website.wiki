@@ -23,10 +23,13 @@ Captain's log, stardate 41171.9.
 Crew morale is at an all-time low the website is crashing 
 
 Captain's log, stardate 41190.3.
-It's been decades since the last update hackers have broken in, the security system has been destroyed. The DDoS attack was too much for the site to handle, personal data is being uploaded to the dark web. I launched a counter-attack but it seems to have no effect. I couldn't track their IP address I fear that there is no way to stop the leak except to power down the servers to preserve the data that hasn't been downloaded.
+It's been decades since the last update hackers have broken in, the security system has been destroyed. The DDoS attack was too much for the site to handle. A worm found its way into the system and personal data is being uploaded to the dark web. I launched a counter-attack but it seems to have no effect on the aggressors. I couldn't track their IP address I fear that there is no way to stop the leak except to power down the servers to preserve the data that hasn't been downloaded.
 
 Captain's log, stardate 41192.8.
 Millions of gigabytes of personal data have been taken. There's currently an ongoing investigation inspecting this website and its crew. I fear lawsuits. 
 
 Captain's log, stardate 41200.7.
-gg no re
+The amount of damage done amounts to over 5 billion dollars, there's no way of paying it off.
+
+Captain's log, stardate 41200.9.
+There's only one course of action left. Farewell, cruel world.
